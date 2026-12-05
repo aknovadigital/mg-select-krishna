@@ -11,7 +11,7 @@ Responsive static dealership website for MG Select Krishna, Chandigarh.
 ## Deployment
 Enable GitHub Pages in repository Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
 
-The working branch for ongoing development is `develop`. Merge reviewed changes into `main` when ready.
+Start new feature or fix branches from the latest `main` branch and merge reviewed pull requests back into `main`.
 
 ## Before launch
 - Confirm with MG/brand team that these official MG vehicle image assets may be used on the dealer website.
