@@ -1,18 +1,22 @@
 # MG Select Krishna
 
-Static, responsive dealership website for MG Select Krishna, Chandigarh.
+Responsive static dealership website for MG Select Krishna, Chandigarh.
 
-## Files
-- `index.html` — homepage and automotive image slideshow
-- `styles.css` — responsive visual system
-- `script.js` — slideshow and mobile navigation
-- `about-us.html`, `privacy.html`, `terms-of-service.html` — information pages
+## Pages
+- `index.html` — homepage with automatic/manual full-screen vehicle slideshow
+- `about-us.html` — MG SELECT corporate-story source page
+- `privacy.html` — MG SELECT corporate privacy policy source page
+- `terms-of-service.html` — MG SELECT Infotainment/iSMART terms source page
 
-## Preview
+## Deployment
 Enable GitHub Pages in repository Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
 
-## Notes
-- The three legal/about pages currently link to the original MG Select pages. Their supplied content has not been copied or modified.
-- Hero images are external Unsplash image URLs and are visual placeholders; replace with approved MG Select/Krishna Motor Garage vehicle photography before launch.
-- This website is a dealer presentation and is not represented as the official MG corporate website.
-- Custom domain can be connected in GitHub Pages settings: `mgselectkrishna.com`.
+The working branch for ongoing development is `develop`. Merge reviewed changes into `main` when ready.
+
+## Before launch
+- Confirm with MG/brand team that these official MG vehicle image assets may be used on the dealer website.
+- Confirm the dealership’s approved legal notices. The supplied Privacy Policy is the MG corporate notice; the supplied Terms of Service covers Infotainment/iSMART rather than general dealership website use.
+- Add approved dealership-specific phone number, enquiry route and any required statutory/dealer disclosures.
+- Connect `mgselectkrishna.com` under GitHub Pages settings after DNS is configured.
+
+The site identifies itself as MG Select Krishna, a dealership website, and not as the official MG corporate website.
